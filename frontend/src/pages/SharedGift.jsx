@@ -1,4 +1,3 @@
-
 import "../styles/SharedGift.css";
 
 function SharedGift({ gift }) {
@@ -19,11 +18,12 @@ function SharedGift({ gift }) {
         <div className="shared-gift-flowers">
           {flowers.map((flower, index) => (
             <div key={index} className="shared-gift-flower">
-              <span>
-                {(flower.emoji || "🌸").repeat(
-                  Math.min(Number(flower.quantity) || 1, 5)
-                )}
-              </span>
+              <img
+                src={flower.image}
+                alt={flower.name || flower.title || "Selected flower"}
+                className="shared-gift-flower-image"
+              />
+
               <small>
                 {flower.name || flower.title || flower.label || "Flower"}
                 {" × "}

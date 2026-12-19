@@ -42,7 +42,8 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 20px;
+  align-items: flex-start;
+  gap: 22px 18px;
 }
 
 .shared-gift-flower {
@@ -50,16 +51,21 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
+  width: 105px;
 }
 
-.shared-gift-flower span {
-  font-size: 35px;
-  overflow-wrap: anywhere;
+.shared-gift-flower-image {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  display: block;
 }
 
 .shared-gift-flower small {
   font-size: 11px;
   color: #71635b;
+  text-align: center;
+  line-height: 1.5;
 }
 
 .shared-gift-greenery {
@@ -100,4 +106,19 @@
   font-size: 10px;
   letter-spacing: 2px;
   text-align: center;
+}
+
+@media (max-width: 480px) {
+  .shared-gift-header h1 {
+    font-size: 36px;
+  }
+
+  .shared-gift-flower {
+    width: 90px;
+  }
+
+  .shared-gift-flower-image {
+    width: 90px;
+    height: 90px;
+  }
 }
