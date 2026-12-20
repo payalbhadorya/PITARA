@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import "./../styles/ArrangeBouquet.css";
+import "../styles/ArrangeBouquet.css";
 
 const greeneryStyles = [
   { name: "Classic Greenery", image: "/greenery/greenery1.png" },
@@ -57,6 +57,7 @@ function ArrangeBouquet({ flowers = [], onBack, onNext }) {
         <button
           className="arrange-button arrange-button-filled"
           onClick={changeArrangement}
+          type="button"
         >
           TRY A NEW ARRANGEMENT
         </button>
@@ -64,6 +65,7 @@ function ArrangeBouquet({ flowers = [], onBack, onNext }) {
         <button
           className="arrange-button arrange-button-outline"
           onClick={changeGreenery}
+          type="button"
         >
           CHANGE GREENERY
         </button>
@@ -110,7 +112,7 @@ function ArrangeBouquet({ flowers = [], onBack, onNext }) {
           <div className="empty-bouquet">
             <span>💐</span>
             <p>No flowers selected yet.</p>
-            <button onClick={onBack}>
+            <button onClick={onBack} type="button">
               GO BACK AND SELECT FLOWERS
             </button>
           </div>
@@ -122,6 +124,7 @@ function ArrangeBouquet({ flowers = [], onBack, onNext }) {
           <button
             className="arrange-button arrange-button-outline"
             onClick={onBack}
+            type="button"
           >
             BACK
           </button>
@@ -130,6 +133,7 @@ function ArrangeBouquet({ flowers = [], onBack, onNext }) {
             className="arrange-button arrange-button-filled"
             onClick={handleNext}
             disabled={totalFlowers === 0}
+            type="button"
           >
             NEXT
           </button>
